@@ -15,13 +15,13 @@ HTML
 문서의 구조
 -----------------
 '''HTML
-<!DOCTYPE html><!--html5 표준을 따르겠다-->
+<!DOCTYPE html>//html5 표준을 따르겠다
   <head>
     <title></title>
     <meta charset="">
-    <!--문서 자체를 꾸며주는 역할-->
+      //문서 자체를 꾸며주는 역할
   </head>
   <body>
-    <!--웹브라우저의 본문에 해당-->
+      //웹브라우저의 본문에 해당
   </body>
 </html>'''
