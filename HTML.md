@@ -14,8 +14,7 @@ HTML
 
 문서의 구조
 -----------------
-<pre>
-<code>
+'''HTML
 <!DOCTYPE html><!--html5 표준을 따르겠다-->
   <head>
     <title></title>
@@ -25,6 +24,4 @@ HTML
   <body>
     <!--웹브라우저의 본문에 해당-->
   </body>
-</html>
-</code>
-</pre>
+</html>'''
