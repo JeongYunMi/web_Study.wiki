@@ -1,6 +1,6 @@
 스터디 목록
 =================
-+ [HTML(예정)](https://github.com/JeongYunMi/web_Study/wiki/HTML)
++ [HTML(진행중)](https://github.com/JeongYunMi/web_Study/wiki/HTML)
 
 + CSS(예정)
 
