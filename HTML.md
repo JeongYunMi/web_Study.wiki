@@ -32,3 +32,13 @@
 ----------------------
 + [HTML 태그 연대기](http://www.martinrinehart.com/frontend-engineering/engineers/html/html-tag-history.html)
 + [HTML 통계](https://www.advancedwebranking.com/html/)
+
+
+주요태그
+--------------------
++ `<p></p>`: 단락처리, css를 통해 디자인 변경 가능
++ `<br>`: 줄바꿈, 닫을 필요 없음 
++ `<img>`: 이미지 태그
+>>속성
+>>    + src="이미지경로jpg"
+>>    + height="" width="" 길이 지정
