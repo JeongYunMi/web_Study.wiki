@@ -46,3 +46,8 @@
     + height="" width="" 길이 지정
 + `<table>`: [table 페이지로 이동](https://github.com/JeongYunMi/web_Study/wiki/HTML_Form)
 + `<form>`: [form 페이지로 이동](https://github.com/JeongYunMi/web_Study/wiki/HTML_Form)
+
+
+정보로서의 HTML
+---------------------
++`<meta>`: 웹페이지의 내용은 아니지만, 웹페이지를 소개하는 내용을 담은 태그
