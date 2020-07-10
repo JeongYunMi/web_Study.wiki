@@ -41,6 +41,7 @@
 + `<img>`: 이미지 태그
     + src="이미지경로jpg"
     + height="" width="" 길이 지정
+#### table
 + `<table>` : 표를 만드는 태그
 ```html
 
@@ -72,7 +73,7 @@
 </html>
 ```
 
-
+#### form
 + `<form>`: 서버로 정보를 전송할 때 사용함
     + `<input type="text">`: 사용자로부터 텍스트 정보를 입력받겠다. 
         + type에는 password, submit 등이 있음
