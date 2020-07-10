@@ -71,7 +71,7 @@
     </label>
     
     <label for="color_blue">
-    <input id="color_blue" type="checkbox" name="color" value="blue">
+    <input id="color_blue" type="checkbox" name="color" value="blue">파란색
     </label>
 </p>
 ```
