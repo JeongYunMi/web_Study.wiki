@@ -1,3 +1,15 @@
+ 목록
+=========
+[1. 하이퍼 텍스트와 속성](#N1)
+2. 태그의 중첩과 목록
+3. 문서의 구조
+4. 변천사와 통계
+5. 주요태그
+6. 정보로서의 HTML
+7. 의미론적인 태그
+8. 검색엔진 최적화
+
+
  하이퍼 텍스트와 속성
 -----------------
 속성 : 태크명만으로는 정보가 불충분할 때 이를 채워주기 위해 고안됨
@@ -48,6 +60,25 @@
 + [`<form>`](https://github.com/JeongYunMi/web_Study/wiki/HTML_Form)
 
 
-정보로서의 HTML
+ 정보로서의 HTML
 ---------------------
 +`<meta>`: 웹페이지의 내용은 아니지만, 웹페이지를 소개하는 내용을 담은 태그
+
+
+의미론적인 태그
+-------------------
++ 아무런 기능이 없으나 의미론적인 역할을 하는 태그
++ [Semantic tag](https://opentutorials.org/course/2039/10954)
+    + `<header></header>`: 화면의 상단(문서의 전체적인 정보 정의)
+    + `<footer></footer>`: 화면의 하단(문서의 전체적인 정보 정의)
+    + `<nav></nav>`: 문서를 탐색하는 네비게이션 항목 정의
+    + `<article></article>`: 문서의 본문
+    + `<section></section>`: 문서의 구획들을 정의
+
+
+<id=""> 검색엔진 최적화
+------------------------
++ 검색엔진: 사용자가 검색한 것에 가장 적합한 컨텐츠를 제공하는 것
++ 검색엔진 최적화: 검색엔진이 해당 컨텐츠를 잘 해석할 수 있도록, 사용자들이 검색했을 때 상위에 노출될 수 있도록 하는 노력들
++ html을 의미론적으로 타당한 코드로 잘 설명해야함
++ [구글 검색엔진 최적화 기본 가이드](http://static.googleusercontent.com/media/www.google.com/ko//intl/ko/webmasters/docs/search-engine-optimization-starter-guide-ko.pdf)
