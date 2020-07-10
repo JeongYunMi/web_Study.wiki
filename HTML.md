@@ -44,8 +44,8 @@
 + `<img>`: 이미지 태그
     + src="이미지경로jpg"
     + height="" width="" 길이 지정
-+ `<table>`: [table 페이지로 이동](https://github.com/JeongYunMi/web_Study/wiki/HTML_Form)
-+ `<form>`: [form 페이지로 이동](https://github.com/JeongYunMi/web_Study/wiki/HTML_Form)
++ [`<table>`](https://github.com/JeongYunMi/web_Study/wiki/HTML_Form)
++ [`<form>`](https://github.com/JeongYunMi/web_Study/wiki/HTML_Form)
 
 
 정보로서의 HTML
