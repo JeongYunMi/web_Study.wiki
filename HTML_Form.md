@@ -54,24 +54,40 @@
     + reset: 입력된 값의 초기화
     + button: 그냥 버튼
 
+   
+ 
 + #### hidden field: 눈에 보이지 않지만 서버쪽으로 어떤 데이터를 전송할 때 사용
     + `<input type="hidden" name="hide" value="egoing">'
     + UI가 없지만 서버로 어떤 값을 전송하고 싶을 때 input의 type을 hidden으로 설정
+
+   
 
 + #### label
     +form태그의 이름 지정
 ```html
 <p>
-    <label for="id_txt">text :</label>
+    <label for="id_txt">text :</label>  <!-- ID 지정 하는 법 -->
     <input id="id_txt" type="text" name="id" value="default value">
 </p>
 <p>
-    <label>
+    <label> <!-- <label 태그로 감싸는 법> -->
     <input type="checkbox" name="color" value="red">붉은색
     </label>
     
-    <label for="color_blue">
+    <label for="color_blue"> 
     <input id="color_blue" type="checkbox" name="color" value="blue">파란색
     </label>
 </p>
 ```
+   
++ #### 메소드: 데이터를 서버로 보내는 방식의 유형
+    + 속성에 method 지정
+    + get(기본): URL에 전달하는 정보가 드러남
+    + post: URL이 아닌 정보를 숨겨서 전송 
+
+   
++ #### UPLOAD
+    +`<input type="file" name="file">`로 사용
+    + method 속성을 post로 지정
+    + enctype="multipart/form-data"로 사용
+    + 서브밋등의 제출 버튼을 이용하여 form의 actuion속성에 정의해둔 서버로 전송
