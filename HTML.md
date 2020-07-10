@@ -74,10 +74,6 @@
 
 
 +`<form>`: 서버로 정보를 전송할 때 사용함
-    + `<input type="text">`: 사용자로부터 텍스트 정보를 입력받겠다. 
-        + type에는 password, submit 등이 있음
-    + name으로 각각의 컨트롤에 이름을 붙여줄 수 있음(서버로 넘어갈 때 이름이 붙어서 넘어감)
-    + `<form action="URL">`: submit을 눌렀을 때 전송된 정보가 도착할 서버  지정
 
 ```html
 <form action="http://localhost/login.php">
