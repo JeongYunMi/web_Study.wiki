@@ -78,6 +78,7 @@
         + type에는 password, submit 등이 있음
     + name으로 각각의 컨트롤에 이름을 붙여줄 수 있음(서버로 넘어갈 때 이름이 붙어서 넘어감)
     + `<form action="URL">`: submit을 눌렀을 때 전송된 정보가 도착할 서버  지정
+
 ```html
 <form action="http://localhost/login.php">
     <p>아이디 : <input type="text" name="id"></p>
