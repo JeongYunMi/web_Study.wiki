@@ -44,7 +44,7 @@
 + `<img>`: 이미지 태그
     + src="이미지경로jpg"
     + height="" width="" 길이 지정
-+ [`<table>`](https://github.com/JeongYunMi/web_Study/wiki/HTML_Form)
++ [`<table>`](https://github.com/JeongYunMi/web_Study/wiki/HTML_Table)
 + [`<form>`](https://github.com/JeongYunMi/web_Study/wiki/HTML_Form)
 
 
