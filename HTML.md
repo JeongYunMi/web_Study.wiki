@@ -99,8 +99,26 @@
 ------------------------
 + `<meta name="viewport" content="width=device-width, initial-scale=1.0">`
 + width=device-width = 화면의 폭을 디바이스의 폭만큼 지정해라
-+ initial-scale=1.0 = 화면을 확대하지도 않고 축소하지도 않은 상태로 보겠다.
++ initial-scale=1.0 = 화면을 확대하지도 않고 축소하지도 않은 상태로 보겠다
 
 
 HTML5 <a id="N11"></a>
 ------------------------
++ 새로운 제출 양식
+    + [input types](https://opentutorials.org/course/2039/11038)
+    + type에 따라 추가 속성을 정의할 수 있다(number - min, max)
++ 새로운 속성들
+    + `<form action="URL" autocomplete="on">`: 자동완성 기능을 키겠다
+        +input 태그 안에서 작성하면 해당부분만 키고 끌 수 있음
+    + placeholder="id를 입력해주세요.": 안에 뜨는 문구
+    + autofocus: 페이지에 접근 시 기본적으로 마우스 포인터가 가 있다
++ 입력 값 체크(유효성 검사)
+    + required: 꼭 입력해주어야 하는 데이터 
+    + pattern="정규표현식(ex>[a-zA-Z].+[0-9])": 패턴 안에는 정규표현식이 들어간다.
+        + 정규 표현식: 어떠한 문자에서 어떠한 패턴을 찾아내서 그 문자가 있는지 없는지 확인
+        + [a-zA-Z]: 대소문자 관계없이 a부터 z까지 한글자
+        + .: 어떤 문자든 상관없이 딱 하나
+        + .+: 어떤 문자든 하나 이상
+        + [0-9]: 끝 한 글자는 숫자여야 한다.
+        + [정규표현식](https://opentutorials.org/course/909/5142)
+    + 유효성 검사를 하더라도 데이터가 넘어가게 할 수는 있다 너무 신뢰X
