@@ -8,7 +8,9 @@
 6. [정보로서의 HTML](#N6)
 7. [의미론적인 태그](#N7)
 8. [검색엔진 최적화](#N8)
-
+9. [웹 개발자 도구](#N9)
+10. [모바일 지원](#N10)
+11. [HTML5](#N11)
 
    
 
@@ -85,3 +87,20 @@
 + html을 의미론적으로 타당한 코드로 잘 설명해야함
 + [구글 검색엔진 최적화 기본 가이드](http://static.googleusercontent.com/media/www.google.com/ko//intl/ko/webmasters/docs/search-engine-optimization-starter-guide-ko.pdf)
 + [검색엔진 최적화](https://github.com/JeongYunMi/web_Study/wiki/HTML_SEO)
+
+
+웹 개발자 도구 <a id="N9"></a>
+------------------------
++ 웹 개발을 할 때 필요한 여러가지 분석작업과 실시간 수정, 테스팅 작업을 도와주는 도구들
++ 필요한 부분을 마우스 오른쪽 클릭하여 검사를 누르면 그 영역에 해당하는 html코드가 선택된다
+
+ 
+모바일 지원 <a id="N10"></a>
+------------------------
++ `<meta name="viewport" content="width=device-width, initial-scale=1.0">`
++ width=device-width = 화면의 폭을 디바이스의 폭만큼 지정해라
++ initial-scale=1.0 = 화면을 확대하지도 않고 축소하지도 않은 상태로 보겠다.
+
+
+HTML5 <a id="N11"></a>
+------------------------
