@@ -1,11 +1,11 @@
 목록
 =====================
-1. CSS 소개
-2. HTML과 CSS 결합
-3. 선택자
+1. [CSS 소개](#N1)
+2. [HTML과 CSS 결합](#N2)
+3. [선택자](#N3)
 
 
-CSS 소개
+CSS 소개 <a id="N1"></a>
 -----------
 + html이 정보를 나타낸다면 css는 디자인적인 부분을 담당
     + html이 정보에만 전념할 수 있도록 함
@@ -13,12 +13,12 @@ CSS 소개
 + `<style></style>` 태그 안의 코드는 css문법으로 해석
 
 
-HTML과 CSS 결합
+HTML과 CSS 결합 <a id="N2"></a>
 -----------------
 + `<style> h2{color:blue} </style>`: h2{color:blue}만을 css문법으로 해석
 + `<h1 style="color:red">hello world</h1>`: color:red만을 css문법으로 해석
 
 
-선택자
+선택자 <a id="N3"></a>
 ---------------
 1. 선택자와 선언
