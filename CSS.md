@@ -21,14 +21,23 @@ HTML과 CSS 결합 <a id="N2"></a>
 
 선택자 <a id="N3"></a>
 ---------------
-1. 선택자와 선언 + h1{ color: red; font-size:12px; }
-+ Selector(선택자): h1
-+ Declaration(선언): color:red; / font-size: 12px
-+ property(속성): color / font-size
-+ value(속성값): red / 12px
-+ 속성과 속성값 사이의 구분자 :
-+ 선언과 선언과의 구분자 ;
+1. 선택자와 선언 
+> h1{ color: red; font-size:12px; }
+> Selector(선택자): h1
+> Declaration(선언): color:red; / font-size: 12px
+> property(속성): color / font-size
+> value(속성값): red / 12px
+> 속성과 속성값 사이의 구분자 :
+> 선언과 선언과의 구분자 ;
 
 
 2. 선택자의 종류
+
+
+
+
+
+
+
+
 
