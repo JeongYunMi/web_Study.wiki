@@ -15,8 +15,8 @@ CSS 소개
 
 HTML과 CSS 결합
 -----------------
-+ `<style> h2{color:blue} </style>`: h2{color:blue}만이 css문법으로 해석
-+ `<h1 style="color:red">hello world</h1>`: color:red만이 css문법으로 해석
++ `<style> h2{color:blue} </style>`: h2{color:blue}만을 css문법으로 해석
++ `<h1 style="color:red">hello world</h1>`: color:red만을 css문법으로 해석
 
 
 선택자
