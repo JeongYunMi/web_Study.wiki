@@ -21,8 +21,7 @@ HTML과 CSS 결합 <a id="N2"></a>
 
 선택자 <a id="N3"></a>
 ---------------
-1. 선택자와 선언
-+ h1{ color: red; font-size:12px; }
+1. 선택자와 선언 + h1{ color: red; font-size:12px; }
 + Selector(선택자): h1
 + Declaration(선언): color:red; / font-size: 12px
 + property(속성): color / font-size
