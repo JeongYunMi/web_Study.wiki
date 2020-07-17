@@ -152,7 +152,7 @@ flex <a id="N6"></a>
     <style>
         .container{
             display: flex;
-            flex-direction: column;
+            flex-direction: column; <!-- 전체 세로 정렬 header-(nav, main, AD)-Footer -->
         }
         header{
             border-bottom:1px solid gray;
@@ -164,7 +164,7 @@ flex <a id="N6"></a>
             text-align: center;
         }
         .content{
-            display:flex;
+            display:flex; <!-- nav, main, AD를 가로정렬 -->
         }
         .content nav{
             border-right:1px solid gray;
@@ -174,7 +174,7 @@ flex <a id="N6"></a>
         }
         nav, aside{
             flex-basis: 150px;
-            flex-shrink: 0;
+            flex-shrink: 0; <!-- 성배 레이아웃은 전체 크기가 작아졌을 때 고통을 분담하지 않음-->
         }
         main{
             padding:10px;
@@ -208,4 +208,8 @@ flex <a id="N6"></a>
 </body>
 </html>
 ```
-![결과물](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=http%3A%2F%2Fcfile24.uf.tistory.com%2Fimage%2F99AEC33B5AC4C4A508EA13)
+![예시자료](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=http%3A%2F%2Fcfile24.uf.tistory.com%2Fimage%2F99AEC33B5AC4C4A508EA13)
+예시자료 :https://victorydntmd.tistory.com/187
+
+### 4. 기타 속성들
+[기타 속성 확인 ](https://opentutorials.org/course/2418/13526)
