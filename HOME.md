@@ -2,9 +2,9 @@
 =================
 + [HTML](https://github.com/JeongYunMi/web_Study/wiki/HTML)
 
-+ [CSS(진행중)](https://github.com/JeongYunMi/web_Study/wiki/CSS)
++ [CSS](https://github.com/JeongYunMi/web_Study/wiki/CSS)
 
-+ JavaScript(예정)
++ [JavaScript](https://github.com/JeongYunMi/web_Study/wiki/JavaScript)
 
 + Node. JS(예정)
 
