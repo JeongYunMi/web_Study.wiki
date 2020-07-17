@@ -6,7 +6,7 @@
 
 + [JavaScript_WEB(하는중)](https://github.com/JeongYunMi/web_Study/wiki/JavaScript_WEB)
 
-+ JavaScript(예정)
++ [JavaScript(예정)](https://github.com/JeongYunMi/web_Study/wiki/JavaScript)
 
 + Node. JS(예정)
 
