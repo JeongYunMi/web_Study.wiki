@@ -75,13 +75,13 @@ Browser Object Model<a id="N3"></a>
 + prompt: 사용자로부터 입력
 ```html
 <input type="button" value="prompt" onclick="func_prompt()" />
-        <script>
-            function func_prompt(){
-                if(prompt('id?') === 'egoing'){
-                    alert('welcome');
-                } else {
-                    alert('fail');
-                }
-            }
+<script>
+    function func_prompt(){
+        if(prompt('id?') === 'egoing'){
+            alert('welcome');
+        } else {
+            alert('fail');
+        }
+    }
+</script>
 ```
-        </script>
