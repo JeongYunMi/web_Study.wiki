@@ -4,7 +4,7 @@
 
 + [CSS](https://github.com/JeongYunMi/web_Study/wiki/CSS)
 
-+ [JavaScript](https://github.com/JeongYunMi/web_Study/wiki/JavaScript)
++ [JavaScript(하는중)](https://github.com/JeongYunMi/web_Study/wiki/JavaScript)
 
 + Node. JS(예정)
 
