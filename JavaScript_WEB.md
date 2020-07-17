@@ -58,5 +58,30 @@ Browser Object Model<a id="N3"></a>
 
 
 ### 2. 사용자와 커뮤니케이션
-+alert
-
++ alert: 경고창 onclick="alert('hello world');"
++ confirm: 확인(true), 취소(false)
+```html
+<input type="button" value="confirm" onclick="func_confirm()" />
+<script>
+    function func_confirm(){
+        if(confirm('ok?')){
+            alert('ok');
+        } else {
+            alert('cancel');
+        }
+    }
+</script>
+```
++ prompt: 대화창
+```html
+<input type="button" value="prompt" onclick="func_prompt()" />
+        <script>
+            function func_prompt(){
+                if(prompt('id?') === 'egoing'){
+                    alert('welcome');
+                } else {
+                    alert('fail');
+                }
+            }
+```
+        </script>
