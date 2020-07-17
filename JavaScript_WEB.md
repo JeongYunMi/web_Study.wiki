@@ -72,7 +72,7 @@ Browser Object Model<a id="N3"></a>
     }
 </script>
 ```
-+ prompt: 대화창
++ prompt: 사용자로부터 입력
 ```html
 <input type="button" value="prompt" onclick="func_prompt()" />
         <script>
