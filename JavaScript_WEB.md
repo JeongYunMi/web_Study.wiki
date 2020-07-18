@@ -101,7 +101,7 @@ Browser Object Model<a id="N3"></a>
     + location.pathname = 웹 서버에 접속했을 때 그 웹서버가 가지고있는 어떤 구체적인 정보를 요청 / /course/1375/6634 이런식
     + location.search / ?id=10
     + location.hash / #hash 등
-+URL 변경
++ URL 변경
     + location.href = "도메인" //이동, 현재 문서를 리로드 하는 것도 가능
     + location = "도메인" //이동22
     + location.reload() //새로고침
