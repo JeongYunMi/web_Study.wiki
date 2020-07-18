@@ -93,7 +93,7 @@ Browser Object Model<a id="N3"></a>
     + 두개의 결과 출력, location.href가 좀 더 선호됨
     + console.log(location) = 객체가 가지고 있는 property들을 분석하여 정보 출력
     + alert(location) = alert는 문자열을 출력하기 때문에 location을 문자화 시켜서 출력
-+URL Parsing
++ URL Parsing
     + console.log(location.protocol, location.host, location.port, location.pathname, location.search, location.hash)
     + location.protocol = 웹브라우저와 웹서버가 통신하기 위한 통신 규약 / http:
     + location.host = 컴퓨터를 식별하는 주소 /opentutorials.org
