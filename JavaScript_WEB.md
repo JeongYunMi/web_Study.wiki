@@ -2,7 +2,7 @@
 ==================
 1. [자바스크립트 소개](#N1)
 2. [HTML에서 JavaScript 로드](#N2)
-3. [Browser Object Mode](#N3)
+3. [Browser Object Model](#N3)
 
 
 
@@ -84,4 +84,40 @@ Browser Object Model<a id="N3"></a>
         }
     }
 </script>
+```
+
+
+### 3. Location 객체
++ 현재 브라우저의 창에 열려있는 문서의 URL을 알려주는 객체
+    + console.log(location.toString(), location.href);    
+    + 두개의 결과 출력, location.href가 좀 더 선호됨
+    + console.log(location) = 객체가 가지고 있는 property들을 분석하여 정보 출력
+    + alert(location) = alert는 문자열을 출력하기 때문에 location을 문자화 시켜서 출력
++URL Parsing
+    + console.log(location.protocol, location.host, location.port, location.pathname, location.search, location.hash)
+    + location.protocol = 웹브라우저와 웹서버가 통신하기 위한 통신 규약 / http:
+    + location.host = 컴퓨터를 식별하는 주소 /opentutorials.org
+    + location.port = 그 컴퓨터에서 사용하고자는 서비스 식별번호
+    + location.pathname = 웹 서버에 접속했을 때 그 웹서버가 가지고있는 어떤 구체적인 정보를 요청 / /course/1375/6634 이런식
+    + location.search / ?id=10
+    + location.hash / #hash 등
++URL 변경
+    + location.href = "도메인" //이동, 현재 문서를 리로드 하는 것도 가능
+    + location = "도메인" //이동22
+    + location.reload() //새로고침
+
+
+
+### 4. Navigator 객체
++ 자바스크립트를 이용해서 브라우저의 정보를 가져올 수 있다.
++ 크로스 브라우징
+    + 표준화 기구에서 만든 기준을 따르지만 그 외의 부분은 자신의 기능에 맞게 꾸린다.
+    + 이에 대해 다르게 반응할 수 있도록 도움을 주는 객체가 Navigator
+    + 브라우저마저 다르게 동작하는 이슈를 크로스 브라우징이라고한다.
+```javascript
+console.dir(navigator); //navigator의 속성을 알 수 있다.
+console.dir(navigator.appName); //크게 변별력이있지는 않다
+console.dir(navigator.appVersion); //브라우저의 버전
+console.dir(navigator.userAgent); //브라우저가 서버측으로 전송하는 USER-AGENT HTTP 헤더의 내용
+console.dir(navigator.platform); //브라우저가 동작하고 있는 운영체제에 대한 정보
 ```
