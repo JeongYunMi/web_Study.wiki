@@ -132,4 +132,5 @@ console.dir(navigator.platform); //브라우저가 동작하고 있는 운영체
     + 'ot': 창에 이름을 붙일 수 있음. open을 재실행했을 때 동일한 이름의 창이 있다면 그곳으로 문서로드
     + 세 번쩨 인자(ex>'width=200, height=200, resizable=yes'): 새 창의 모양과 관련된 속성
         + resizable=yes: 창 크기 변경 가능
-+
++ 상호작용
+    + window.open은 해당 html 파일을 담고있는 window객체를 리턴값으로 받아온다
