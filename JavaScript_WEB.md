@@ -121,3 +121,15 @@ console.dir(navigator.appVersion); //브라우저의 버전
 console.dir(navigator.userAgent); //브라우저가 서버측으로 전송하는 USER-AGENT HTTP 헤더의 내용
 console.dir(navigator.platform); //브라우저가 동작하고 있는 운영체제에 대한 정보
 ```
++ 기능테스트 
+
+
+### 5. 창 제어
++ window.open('이름.html') 메소드 = 새 창 생성
+    + 인자 생략: 이름이 붙지 않은 새 창 생성
+    + '_self': 스크립트가 실행되는 창을 의미
+    + '_blank': 새 창을 의미
+    + 'ot': 창에 이름을 붙일 수 있음. open을 재실행했을 때 동일한 이름의 창이 있다면 그곳으로 문서로드
+    + 세 번쩨 인자(ex>'width=200, height=200, resizable=yes'): 새 창의 모양과 관련된 속성
+        + resizable=yes: 창 크기 변경 가능
++
