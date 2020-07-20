@@ -15,3 +15,27 @@ var lis = ul.getElementsByTagName('li');//ul의 자식 중 li태그인 엘리먼
 
 
 ### 4. document.querySelector 
++ css 선택자를 이용하여 객체를 조회하는 방법
++ 기본적으로 첫 객체만이 조회됨
+```javascript
+var li = document.querySelector('li'); //css 선택자를 이용하여 태그 조회
+var li = document.querySelector('.active'); //css 선택자를 이용하여 클래스 조회
+```
++ document.querySelectorAll
+    + 모든 객체를 조회
+
+
+jQuery
+------------------------------
++ 자주 사용하는 로직을 재사용할 수 있도록 고안된 소프트웨어 라이브러리
+
+### 1. 사용법
+```javascript
+<script  src="http://code.jquery.com/jquery-latest.min.js"></script>
+<script>
+jQuery( document ).ready(function( $ ) {
+      $('body').prepend('<h1>Hello world</h1>'); //태그의 이름이 body인 엘리먼트 앞쪽에
+                                                //<h1>Hello world</h1>를 추가
+    });
+</script>
+```
