@@ -179,7 +179,6 @@ console.log(t2.attr('checked')); // checked
 console.log(t2.prop('checked')); // true
 </script>
 ```
-
     + 프로퍼티를 어떤 이름으로 사용하던 올바르게 보정
 ```html
 <div id="t1">opentutorials</div>
@@ -257,7 +256,7 @@ DOCUMENT_POSITION_CONTAINED_BY 16
 DOCUMENT_POSITION_IMPLEMENTATION_SPECIFIC 32
 ```
     + Node.nodeName: node의 이름(태그명)을 의미
-+ [Node 변경 API](https://opentutorials.org/course/1375/6701)
++ [Node 변경 API - 추가](https://opentutorials.org/course/1375/6701)
 ```html
 <ul id="target">
     <li>HTML</li>
@@ -284,4 +283,143 @@ DOCUMENT_POSITION_IMPLEMENTATION_SPECIFIC 32
 </script>
 ```
 
++ node의 변경 API - 삭제
+```html
+<ul>
+    <li>HTML</li>
+    <li>CSS</li>
+    <li id="target">JavaScript</li> 
+</ul>
+<input type="button" onclick="callRemoveChild();" value="removeChild()" />
+<script>
+    function callRemoveChild(){
+        var target = document.getElementById('target'); 
+        target.parentNode.removeChild(target); //id가 target인 노드를 지우기 위해서 그 부모 노드를 가져와야한다.
+    }
+</script>
+```
 
++ node의 변경 API - 변경
+```html
+<ul>
+    <li>HTML</li>
+    <li>CSS</li>
+    <li id="target">JavaScript</li>
+</ul>
+<input type="button" onclick="callReplaceChild();" value="replaceChild()" />
+<script>
+    function callReplaceChild(){
+        var a = document.createElement('a'); //앵커태그를 가진 엘리먼트 생성
+        a.setAttribute('href', 'http://opentutorials.org/module/904/6701'); //만들어진 앵커태그에 URL연결
+        a.appendChild(document.createTextNode('Web browser JavaScript')); //텍스트와 연결
+ 
+        var target = document.getElementById('target'); //바꿀 id 지정
+        target.replaceChild(a,target.firstChild); //넣을 엘리먼트와 교체하려고 하는 내용을 교체
+    }
+</script>
+```
+
++ jQuery 노드 변경 API
+    + jQuery에서 노드를 제어하는 기능은 주로 [Manipulation](http://api.jquery.com/category/manipulation/) 카테고리에 속해 있다. 
+    + 추가
+![추가 관련 메소드 4가지](https://s3.ap-northeast-2.amazonaws.com/opentutorials-user-file/module/904/2278.png)
+        + before: 해당 태그 전에 추가
+        + after: 해당 태그 이후에 추가
+        + prepend: 해당 태그 컨텐츠 전에 추가
+        + append: 해당 태그 컨텐츠 후에 추가
+        + ex> $('.target').before('<div>before</div>');
+    + 삭제
+        + remove: 선택된 엘리먼트를 제거
+        + empty: 선택된 엘리먼트의 텍스트 노드 제거
+```html
+<div class="target" id="target1">
+    target 1
+</div>
+ 
+<div class="target" id="target2">
+    target 2
+</div>
+ 
+<input type="button" value="remove target 1" id="btn1" />
+<input type="button" value="empty target 2" id="btn2" />
+<script src="//code.jquery.com/jquery-1.11.0.min.js"></script>
+<script>
+    $('#btn1').click(function(){
+        $('#target1').remove();
+    })
+    $('#btn2').click(function(){
+        $('#target2').empty();
+    })
+</script>
+```
+
+    + 바꾸기
+        + replaceWith: 제어대상 먼저 지정
+        + replaceAll: 제어대상을 인자로 전달
+```html
+<div class="target" id="target1">
+    target 1
+</div>
+ 
+<div class="target" id="target2">
+    target 2
+</div>
+ 
+<input type="button" value="replaceAll target 1" id="btn1" />
+<input type="button" value="replaceWith target 2" id="btn2" />
+<script src="//code.jquery.com/jquery-1.11.0.min.js"></script>
+<script>
+    $('#btn1').click(function(){
+        $('<div>replaceAll</div>').replaceAll('#target1');
+    })
+    $('#btn2').click(function(){
+        $('#target2').replaceWith('<div>replaceWith</div>');
+    })
+</script>
+```
+
+    + 복제
+```html
+<div class="target" id="target1">
+    target 1
+</div>
+ 
+<div class="target" id="target2">
+    target 2
+</div>
+ 
+<div id="source">source</div>
+ 
+<input type="button" value="clone replaceAll target 1" id="btn1" />
+<input type="button" value="clone replaceWith target 2" id="btn2" />
+<script src="//code.jquery.com/jquery-1.11.0.min.js"></script>
+<script>
+    $('#btn1').click(function(){
+        $('#source').clone().replaceAll('#target1');
+    })
+    $('#btn2').click(function(){
+        $('#target2').replaceWith($('#source').clone());
+    })
+</script>
+```
+
+
+    + 이동
+```html
+<div class="target" id="target1">
+    target 1
+</div>
+ 
+<div id="source">source</div>
+ 
+<input type="button" value="append source to target 1" id="btn1" />
+<script src="//code.jquery.com/jquery-1.11.0.min.js"></script>
+<script>
+    $('#btn1').click(function(){
+        $('#target1').append($('#source'));
+    })
+</script>
+```
+
+Document 객체
+------------------------
