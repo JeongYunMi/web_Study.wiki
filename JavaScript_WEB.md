@@ -11,9 +11,8 @@
 ------------------
 + html: 정보
 + css: 디자인
-+ JavaScript: 웹브라우저, html 제어<a id="move1"></a>
-[ ![window객체](https://media.vlpt.us/images/bungouk6829/post/a2cd5b77-f294-4e37-a3bb-f969c14a9e41/window%E1%84%80%E1%85%A2%E1%86%A8%E1%84%8E%E1%85%A6.png) ](#move2)
-윈도우 객체: https://velog.io/@bungouk6829/Javascript
++ JavaScript: 웹브라우저, html 제어
+
 
 
 HTML에서 JavaScript 로드<a id="N2"></a>
@@ -51,7 +50,7 @@ Browser Object Model<a id="N3"></a>
 -----------------------------
 + 웹브라우저를 제어하기 위해서 브라우저가 제공해주는 객체들
 + js를 통해서 새창 열기, 현재창의 URL알아내기 등
-+ [BOM]()
++ [BOM](https://github.com/JeongYunMi/web_Study/wiki/JS_WEB_BOM)
  
 
 
