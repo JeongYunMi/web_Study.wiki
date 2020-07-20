@@ -54,10 +54,9 @@ HTMLElement
 ------------------------------
 + getElement*의 리턴값을 보여준다
 ```javascript
-<script>
-    var li = document.getElementById('active');
-    console.log(li.constructor.name); //document.getElementById : 리턴 데이터 타입은 HTMLLIELement
-    var lis = document.getElementsByTagName('li');
-    console.log(lis.constructor.name); //document.getElementsByTagName : 리턴 데이터 타입은 HTMLCollection
-</script>
+var li = document.getElementById('active');
+console.log(li.constructor.name); //document.getElementById : 리턴 데이터 타입은 HTMLLIELement
+var lis = document.getElementsByTagName('li');
+console.log(lis.constructor.name); //document.getElementsByTagName : 리턴 데이터 타입은 HTMLCollection
+
 ```
