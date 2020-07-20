@@ -263,15 +263,15 @@ DOCUMENT_POSITION_IMPLEMENTATION_SPECIFIC 32
     <li>HTML</li>
     <li>CSS</li>
 </ul>
-<input type="button" onclick="callAppendChild();" value="appendChild()" />
-<input type="button" onclick="callInsertBefore();" value="insertBefore()" />
+<input type="button" onclick="callAppendChild();" value="appendChild()" />  //버튼 입력시 callAppendChild() 호출
+<input type="button" onclick="callInsertBefore();" value="insertBefore()" /> //버튼 입력시 callInsertBefore() 호출
 <script>
     function callAppendChild(){
-        var target = document.getElementById('target');
-        var li = document.createElement('li');
-        var text = document.createTextNode('JavaScript');
-        li.appendChild(text);
-        target.appendChild(li);
+        var target = document.getElementById('target'); 
+        var li = document.createElement('li');     //li태그의 엘리먼트 생성
+        var text = document.createTextNode('JavaScript'); //textnode 만듦
+        li.appendChild(text);  //만든 엘리먼트와 텍스트 연결
+        target.appendChild(li); //ul태그의 마지막 자식으로 추가
     }
  
     function callInsertBefore(){
@@ -279,7 +279,7 @@ DOCUMENT_POSITION_IMPLEMENTATION_SPECIFIC 32
         var li = document.createElement('li');
         var text = document.createTextNode('jQuery');
         li.appendChild(text);
-        target.insertBefore(li, target.firstChild);
+        target.insertBefore(li, target.firstChild); //만들어진 엘리먼트를 ul태그의 첫번째 자식 이전에 등록 
     }
 </script>
 ```
