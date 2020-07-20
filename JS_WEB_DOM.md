@@ -118,7 +118,7 @@ Element 객체
     + t는 HTMLLIElement이고, HTMLLIElement는 HTMLElement를 상속받는다.
 + Element(DOM)는 HTML만을 제어하기 위한 모델이 아니기 때문에 일반적인 규격만을 정의하고 각각의 구체적인 언어를 위한 기능은 HTMLElement나 다른 객체를 통해서 추가하여 사용하고 있다
 + [주요기능](https://opentutorials.org/course/1375/6681)
-+ 1. 식별자 API
++ 식별자 API
     + Element.tagName = 해당 엘리먼트의 태그이름을 알아낸다. 변경은 X
     + console.log(document.getElementById('active').tagName)
         + document.getElementById('active')는 HTMLLIElement이고 이는 Element의 상속이기 때문에 사용가능
@@ -126,13 +126,13 @@ Element 객체
         + 변경 가능
     + Element.className = 여러개의 엘리먼트를 그룹핑
     + Element.classList = className보다 편리
-+ 2. 조회 API
++ 조회 API
     + 조회의 범위를 줄일 수 있음
-+ 3. 속성 API
++ 속성 API
     + 속성은 HTML에서 태그명만으로는 부족한 정보를 보충한다.
     + 앵커 태그 t에서 t.getAttribute('href') 등으로 정보를 빼올 수 있다. ''는 id, title 등을 지원
     + t.setAttribute('href', 'naver.com'), t.remove('title'), t.hasAttribute('href', 'naver.com')식의 방식으로도 사용가능
-+ 4. 속성과 프로퍼티
++ 속성과 프로퍼티
     + 모든 엘리먼트의 HTML 속성은 자바스크립트 객체의 속성과 프로퍼티로 제어 가능하다
 ```javascript
 var target = document.getElementById('target');
@@ -150,7 +150,7 @@ console.log('target.href', target.href);
 console.log('target.getAttribute("href")', target.getAttribute("href"));
 ```
 
-+ 5. jQuery 속성 제어 API
++ jQuery 속성 제어 API
     + DOM의 setAttribute, getAttribute에 대응 되는 메소드는 attr이고 removeAttribute에 대응되는 메소드는 removeAttr이 있다
 ```html
 <a id="target" href="http://opentutorials.org">opentutorials</a>
@@ -191,7 +191,7 @@ $('#t2').prop('class', 'current');
 </script>
 ```
 
-+ 6. jQuery 조회 범위 제한
++ jQuery 조회 범위 제한
     + 조회의 범위를 어떤 객체의 하위 엘리먼트로 줄이고 싶을 때 쓰는 2가지 방법
 ```html
 <ul>
