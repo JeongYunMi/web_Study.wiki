@@ -1,8 +1,9 @@
-### 1. [ 전역객체 window<a id="move2"></a> ](#move1)
+### 1. 전역객체 window
 + window 객체는 모든 객체가 소속된 객체
 + 전역객체이면서 창이나 프레임을 의미
 + 전역변수와 함수는 window 객체의 프로퍼티와 메소드
-
+[ ![window객체](https://media.vlpt.us/images/bungouk6829/post/a2cd5b77-f294-4e37-a3bb-f969c14a9e41/window%E1%84%80%E1%85%A2%E1%86%A8%E1%84%8E%E1%85%A6.png) ](#move2)
+윈도우 객체: https://velog.io/@bungouk6829/Javascript
 
 ### 2. 사용자와 커뮤니케이션
 + alert: 경고창 onclick="alert('hello world');"
