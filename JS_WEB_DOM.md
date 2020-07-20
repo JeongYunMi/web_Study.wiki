@@ -39,3 +39,25 @@ jQuery( document ).ready(function( $ ) {
     });
 </script>
 ```
+
+
+### 2. 기본문법
++ $('li').css('color', 'red');
++ $: jQuery function
++ li: css 선택자
++ .: jQuery 함수가 리턴한 어떤 객체(들)
++ css: 리턴한 객체들에 대해 css 메소드를 호출하겠다
++ `$('$active').css('color', 'red').css('textDecoration', 'underline');`
+
+
+HTMLElement
+------------------------------
++ getElement*의 리턴값을 보여준다
+```javascript
+<script>
+    var li = document.getElementById('active');
+    console.log(li.constructor.name); //document.getElementById : 리턴 데이터 타입은 HTMLLIELement
+    var lis = document.getElementsByTagName('li');
+    console.log(lis.constructor.name); //document.getElementsByTagName : 리턴 데이터 타입은 HTMLCollection
+</script>
+```
