@@ -4,6 +4,7 @@
 2. [HTML에서 JavaScript 로드](#N2)
 3. [Browser Object Model](#N3)
 4. [Document Object Model](#N4)
+5. [Text](#N5)
 
 
 
@@ -57,3 +58,11 @@ Browser Object Model<a id="N3"></a>
 Document Object Model<a id="N4"></a>
 -----------------------------
 + [DOM](https://github.com/JeongYunMi/web_Study/wiki/JS_WEB_DOM)
+
+
+Text 객체<a id="N5"></a>
+------------------
+![텍스트객체](https://s3.ap-northeast-2.amazonaws.com/opentutorials-user-file/module/904/2257.png)
+생활코딩-택스트객체
++ 텍스트 객체는 텍스트 노드에 대한 DOM 객체로 CharcterData를 상속 받는다.
++ DOM에서는 공백이나 줄바꿈도 텍스트 노드 
