@@ -6,8 +6,9 @@
 4. [Document Object Model](#N4)
 5. [Text](#N5)
 6. [문서의 기하학적 특성](#N6)
-7. [이벤트](#7)
-
+7. [이벤트](#N7)
+8. [jQuery 이벤트](#N8)
+9. [네트워크 통신](#N9)
 
 
 자바스크립트 소개<a id="N1"></a>
@@ -183,3 +184,171 @@ console.log('screen.width:', screen.width, 'screen.height:', screen.height);
 이벤트 <a id="N7"></a>
 ----------------
 + [이벤트](https://github.com/JeongYunMi/web_Study/wiki/JS_Event)
+
+
+jQuery 이벤트<a id="N8"></a>
+------------------
++ 크로스 브라우징을 알아서 해결
++ 보다 적은 코드로 이벤트 구현 가능
+```html
+<input type="button" id="pure" value="pure" />
+<input type="button" id="jquery" value="jQuery" />
+<script src="//code.jquery.com/jquery-1.11.0.min.js"></script>
+<script>
+    // 순수하게 구현했을 때
+    var target = document.getElementById('pure');
+    if(target.addEventListener){
+        target.addEventListener('click', function(event){
+            alert('pure');
+        });
+    } else { //기능테스트 조건문
+        target.attachEvent('onclick', function(event){
+            alert('pure');
+        });
+    }
+ 
+    // jQuery를 사용했을 때
+    $('#jquery').on('click', function(event){//on API
+        alert('jQuery');
+    })
+</script>
+```
++ on API
+    + .on( events [, selector ] [, data ], handler(eventObject) )
+    + event : 등록하고자 하는 이벤트 타입을 지정한다. (예: "click")
+    + selector : 이벤트가 설치된 엘리먼트의 하위 엘리먼트를 이벤트 대상으로 필터링함
+    + data : 이벤트가 실행될 때 핸들러로 전달될 데이터를 설정함
+    + handler : 이벤트 핸들러 함수
+
++ on API- 필터링
+```html
+<ul>
+    <li><a href="#">HTML</a></li>
+    <li><a href="#">CSS</a></li>
+    <li><a href="#">JavaScript</a></li>
+</ul>
+<script  src="http://code.jquery.com/jquery-latest.min.js"></script>
+<script>                                         //selector 
+    $('ul').on('click','a, li', function(event){ //ul태그 하위의 a태그와 li태그가 선택되었을 때로 필터링
+        console.log(this.tagName); //a와 li중 클릭된 태그 출력
+    })
+</script>
+```
+    + late binding
+```html
+<script src="//code.jquery.com/jquery-1.11.0.min.js"></script>
+<script>
+    $('body').on('click','a, li', function(event){
+        console.log(this.tagName);
+    })
+</script>
+<ul>
+    <li><a href="#">HTML</a></li>
+    <li><a href="#">CSS</a></li>
+    <li><a href="#">JavaScript</a></li>
+</ul>
+```
++ `$('ul').on('click','a, li', function(event)`과 같이 존재하지 않는 태그에 대해서는 이벤트를 달 수 없으나 $('body').on('click','a, li', function(event)라고 하면 존재하지 않는 태그에 대해서도 이벤트를 달 수 있다.
+
+
+    + 다중 바인딩
+        + 하나의 엘리먼트에 여러개의 이벤트 타입을 동시에 등록 가능
+```javascript
+$('#target').on('focus blur', function(e){ //focus와 blur과 같이 같은 이벤트에 동일한 이벤트 설치
+    $('#status').html(e.type);
+})
+/*
+var handler = function(e){
+   $(#status).html(e.type);
+}
+$('#target').on('focus', handler).on('blur',handler);
+로도 사용가능*/
+```
+
+
+    + 이벤트 제거
+```javascript
+<input type="text" id="target"></textarea>
+<input id="remove"  type="button" value="remove" />
+<p id="status"></p>
+<script src="//code.jquery.com/jquery-1.11.0.min.js"></script>
+<script>
+  var handler = function(e){
+    $('#status').text(e.type+Math.random());
+  };
+  $('#target').on('focus blur', handler)
+  $('#remove').on('click' , function(e){
+    $('#target').off('focus blur', handler); //몇개의 이벤트가 등록되어있던 한 방에 정리
+    console.log(32);
+  })
+</script>
+```
+
+
+
+네트워크 통신 <a id="N9"></a>
+------------------
++ 자바 스크립트를 이용해서 내부적으로 통신을 할 수 있는 방법
+
+### 1. Ajax(Asynchronous JavaScript and XML)
++ 비동기적 자바스크립트와 XML
++ 자바 스크립트를 이용해서 비동기적으로 서버와 브라우저가 데이터를 주고받는 방식
++ 사용하는 API: XMLHttpRequest
+```javascript
+<p>time : <span id="time"></span></p>
+<input type="button" id="execute" value="execute" />
+<script>
+document.querySelector('input').addEventListener('click', function(event){
+    var xhr = new XMLHttpRequest();
+    xhr.open('GET', './time.php'); //get방식으로 time.php와 통신하겠다
+    xhr.onreadystatechange = function(){ //통신하며 상태가 변할 때마다 onreadystatechange호출
+        if(xhr.readyState === 4 && xhr.status === 200){ //통신이 완료했고 성공했을 경우
+            document.querySelector('#time').innerHTML = xhr.responseText; //서버에서 받아온 값을 넣어주겠다.
+        }
+    }
+    xhr.send(); //send가 호출될 때 xhr.open('GET', './time.php');로 통신을 시작
+}); 
+</script> 
+```
++ post방식
+```html
+<p>time : <span id="time"></span></p>
+<select id="timezone">
+    <option value="Asia/Seoul">asia/seoul</option>
+    <option value="America/New_York">America/New_York</option>
+</select>
+<select id="format">
+    <option value="Y-m-d H:i:s">Y-m-d H:i:s</option>
+    <option value="Y-m-d">Y-m-d</option>
+</select>
+<input type="button" id="execute" value="execute" />
+<script>
+document.querySelector('input').addEventListener('click', function(event){
+    var xhr = new XMLHttpRequest();
+    xhr.open('POST', './time2.php');
+    xhr.onreadystatechange = function(){
+        document.querySelector('#time').innerHTML = xhr.responseText;
+    }
+    xhr.setRequestHeader("Content-Type", "application/x-www-form-urlencoded");
+    var data = '';
+    data += 'timezone='+document.getElementById('timezone').value;
+    data += '&format='+document.getElementById('format').value;
+    xhr.send(data); 
+});
+</script> 
+```
+    + timezone=Asia/Seoul&format=Y=m-d
+    + 값과 값 구분 &
+    + 값의 이름과 값의 내용 =
+
+
+### 2. JSON(JavaScript Object Notation)
++ 자바 스크립트에서 객체를 만들 때 사용하는 표현식
+    + `var person = {"height":174, "job":"programmer"}` - 객체
+    + `var member = ["height", "job","programmer"]` - 배열
+    + 배열이나 객체 상태 그대로 보낼 수 있는 방식이 없다
+    + 이러한 불편을 해소하기 위해 만든 규칙 json
+    + 줄바꿈시 \처리
++ API
+    + JSON.parse(): 인자로 전달된 문사열을 자바스크립트의 데이터로 변환한다.
+    + JSON.stringify(): 인자로 전달된 자바스크립트의 데이터를 문자열로 변환한다.
