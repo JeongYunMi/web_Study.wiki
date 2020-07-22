@@ -6,6 +6,7 @@
 4. [Document Object Model](#N4)
 5. [Text](#N5)
 6. [문서의 기하학적 특성](#N6)
+7. [이벤트](#7)
 
 
 
@@ -115,7 +116,7 @@ console.log(t2.nextSibling.firstChild.nodeValue); //Hello world출력
 
 
 
-문서의 기하학적 특성<a href="N6"></a>
+문서의 기하학적 특성<a id="N6"></a>
 ------------------
 ### 1. 엘리먼트의 위치와 크기
 ![엘리먼트의 크기나 위치 알아내기](https://s3.ap-northeast-2.amazonaws.com/opentutorials-user-file/module/904/2402.png)
@@ -135,5 +136,50 @@ console.log(t2.nextSibling.firstChild.nodeValue); //Hello world출력
 ### 2. 뷰포트
 + 스크롤이 존재하는 페이지에서 사용자가 한 번에 볼 수 있는 영역
 ```html
+ <style>
+    body{
+        padding:0;
+        margin:0;
+    }
+    div{
+        border:50px solid #1065e6;
+        padding:50px;
+        margin:50px;
+    }
+    #target{
+        width:100px;
+        height:2000px;
+    }
+</style>
+    <div>
+        <div id="target">
+            Coding
+        </div>
+    </div>
  
+<script> //setInterval(함수, 숫자(1000이 1초)): 1초마다 함수를 반복호출
+var t = document.getElementById('target');
+setInterval(function(){
+    console.log('getBoundingClientRect : ', t.getBoundingClientRect().top, 'pageYOffset:', window.pageYOffset);
+}, 1000) //window.pageYOffset: 스크롤한 크기 40으로 나올경우 40픽셀만큼 스크롤했음을 의미
+</script>
 ```
+
+
+### 3. 스크롤제어
++ window.scrollTo(0, 1000);
++ 0 = x, 1000= y 1000만큼의 스크롤 이동
+
+
+### 4. 스크린의 크기
+```javascript
+console.log('window.innerWidth:', window.innerWidth, 'window.innerHeight:', window.innerHeight);
+console.log('screen.width:', screen.width, 'screen.height:', screen.height);
+```
++ window.innerWidth, window.innerHeight : inner로 시작하는 API는 뷰포트상의 크기
++ screen.width, screen.height: 사용하고 있는 모니터 해상도의 크기
+
+
+이벤트 <a id="N7"></a>
+----------------
++ [이벤트](https://github.com/JeongYunMi/web_Study/wiki/JS_Event)
