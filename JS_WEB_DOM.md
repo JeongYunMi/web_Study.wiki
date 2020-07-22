@@ -327,7 +327,7 @@ DOCUMENT_POSITION_IMPLEMENTATION_SPECIFIC 32
         + after: 해당 태그 이후에 추가
         + prepend: 해당 태그 컨텐츠 전에 추가
         + append: 해당 태그 컨텐츠 후에 추가
-        + ex> $('.target').before('<div>before</div>');
+        + ex> $('.target').before('`<div>before</div>`');
     + 삭제
         + remove: 선택된 엘리먼트를 제거
         + empty: 선택된 엘리먼트의 텍스트 노드 제거
