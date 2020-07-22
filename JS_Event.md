@@ -213,7 +213,7 @@ INPUT BODY bubbling
     + 텍스트 필드에 포커스를 준 상태에서 키보드를 입력하면 텍스트가 입력된다.
     + 폼에서 submit 버튼을 누르면 데이터가 전송된다.
     + a 태그를 클릭하면 href 속성의 URL로 이동한다.
-+ 1. inline
++ inline
 ```html
 <p>
     <label>prevent event on</label><input id="prevent" type="checkbox" name="eventprevent" value="on" />
@@ -228,7 +228,7 @@ INPUT BODY bubbling
 </p>
 ```
 
-+ 2. 프로퍼티
++ 프로퍼티
 ```html
 <p>
     <label>prevent event on</label><input id="prevent" type="checkbox" name="eventprevent" value="on" />
@@ -255,7 +255,7 @@ INPUT BODY bubbling
 </script>
 ```
 
-+ 3. addEventListener
++ addEventListener
 ```html
 <p>
             <label>prevent event on</label><input id="prevent" type="checkbox" name="eventprevent" value="on" />
@@ -286,7 +286,7 @@ INPUT BODY bubbling
 이벤트 타입
 --------------------
 ### 폼
-+ 1. submit
++ submit
     + 전송 전에 텍스트 필드에 값이 입력 되었는지를 확인하고 만약 값이 입력되지 않았다면 전송을 중단한다
 ```html
 <form id="target" action="result.html">
@@ -304,7 +304,7 @@ t.addEventListener('submit', function(event){
 </script>
 ```
 
-+ 2. change
++ change
     + 폼 컨트롤의 값이 변경 되었을 때 발생하는 이벤트
     + input(text,radio,checkbox), textarea, select 태그에 적용
 ```html
@@ -320,7 +320,7 @@ t.addEventListener('change', function(event){
 
 + 3. blur, focus
     + focus는 엘리먼트에 포커스가 생겼을 때, blur은 포커스가 사라졌을 때 발생하는 이벤트
-    + <base>, <bdo>, <br>, <head>, <html>, <iframe>, <meta>, <param>, <script>, <style>, <title>를 제외한 모든 태그에 발생
+    + `<base>, <bdo>, <br>, <head>, <html>, <iframe>, <meta>, <param>, <script>, <style>, <title>`를 제외한 모든 태그에 발생
 ```html
 <input id="target" type="name" />
 <script>
@@ -359,7 +359,7 @@ window.addEventListener('DOMContentLoaded', function(){
 
 
 ### 마우스
-+ 1. 이벤트 타입
++ 이벤트 타입
     + click: 클릭했을 때 발생하는 이벤트. 
     + dblclick: 더블클릭을 했을 때 발생하는 이벤트
     + mousedown: 마우스를 누를 때 발생
@@ -368,9 +368,9 @@ window.addEventListener('DOMContentLoaded', function(){
     + mouseover: 마우스가 엘리먼트에 진입할 때 발생
     + mouseout: 마우스가 엘리먼트에서 빠져나갈 때 발생
     + contextmenu: 컨텍스트 메뉴가 실행될 때 발생
-+ 2. 키보드 조합: 마우스 이벤트가 호출될 때 특수키의 눌려짐 상태 감지
++ 키보드 조합: 마우스 이벤트가 호출될 때 특수키의 눌려짐 상태 감지
     + event.shiftKey
     + event.altKey
     + event.ctrlKey
-+ 3. 마우스 포인터의 위치는 이벤트 객체의 clientX와 clientY 사용
++ 마우스 포인터의 위치는 이벤트 객체의 clientX와 clientY 사용
 + [예제확인](https://opentutorials.org/course/1375/6766)
