@@ -351,4 +351,24 @@ document.querySelector('input').addEventListener('click', function(event){
     + 줄바꿈시 \처리
 + API
     + JSON.parse(): 인자로 전달된 문사열을 자바스크립트의 데이터로 변환한다.
+```
+> var info = '{\
+   "font_face" : "iconsolata",\
+   "font_size": 30,\
+   "ignored_packages":\
+   [\
+   ],\
+   "line_numbers": false\
+}'
+
+> info
+"{ "font_face" : "iconsolata", "font_size": 30, "ignored_packages": [  ], "line_numbers": false}"
+
+> var infoobj = JSON.parse(info);
+{font_face: "iconsolata", font_size: 30, ignored_packages: Array(0), line_numbers: false}
+```
+
     + JSON.stringify(): 인자로 전달된 자바스크립트의 데이터를 문자열로 변환한다.
+
+
+### 3. JSON 포맷을 이용한 Ajax 통신
