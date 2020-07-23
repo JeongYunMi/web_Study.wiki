@@ -374,9 +374,38 @@ document.querySelector('input').addEventListener('click', function(event){
 ### 3. JSON 포맷을 이용한 Ajax 통신
 ```
 <?php
-
 $timezones = ["Asia/Seoul", "America/New_York"];
 header('Content-Type: application/json');
 echo json_encode($timezones);//php데이터를 json 형식으로 전환
 ?> //결과: ["Asia\/Seoul","America\/New_York"]
 ```
+```html
+<p id="timezones"></p>
+<input type="button" id="execute" value="execute" />
+<script>
+document.querySelector('input').addEventListener('click', function(event){
+var xhr = new XMLHttpRequest();
+xhr.open('GET', './time2.php');
+xhr.onreadystatechange = function(){
+if(xhr.readyState === 4 && xhr.status === 200){
+var _tzs = xhr.responseText;
+var tzs = JSON.parse(_tzs); // 서버에서 전송한 json 데이터를 자바스크립트 배열로 전환
+var _str = '';
+for(var i = 0; i< tzs.length; i++){
+_str += '<li>'+tzs[i]+'</li>';
+}
+_str = '<ul>'+_str+'</ul>';
+ 
+  document.querySelector('#timezones').innerHTML = _str;
+      }
+   }
+xhr.send(); 
+}); 
+</script> 
+```
+
+
+### 4. jQuery Ajax 통신
++ jOuery를 이용하여 Ajax를 사용하게 되면 크로스 브라우징 이슈가 제이쿼리에 의해해결된다는 점이다
++ 여러가지 편리한 가능 제공
++ [jQuery Ajax API](https://api.jquery.com/category/ajax/)
