@@ -372,3 +372,11 @@ document.querySelector('input').addEventListener('click', function(event){
 
 
 ### 3. JSON 포맷을 이용한 Ajax 통신
+```
+<?php
+
+$timezones = ["Asia/Seoul", "America/New_York"];
+header('Content-Type: application/json');
+echo json_encode($timezones);//php데이터를 json 형식으로 전환
+?> //결과: ["Asia\/Seoul","America\/New_York"]
+```
