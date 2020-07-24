@@ -4,10 +4,10 @@
 
 + [CSS](https://github.com/JeongYunMi/web_Study/wiki/CSS)
 
-+ [JavaScript_WEB(하는중)](https://github.com/JeongYunMi/web_Study/wiki/JavaScript_WEB)
++ [JavaScript_WEB](https://github.com/JeongYunMi/web_Study/wiki/JavaScript_WEB)
 
 + [JavaScript(예정)](https://github.com/JeongYunMi/web_Study/wiki/JavaScript)
 
-+ Node. JS(예정)
++ [Node. JS(하는 중)](https://github.com/JeongYunMi/web_Study/wiki/Node_JS)
 
 + React(예정)
